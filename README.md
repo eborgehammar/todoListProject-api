@@ -15,3 +15,4 @@ run *docker compose up -d*
 run application via run OR mvn spring-boot:run in terminal
 Application should start up on port 8080
 
+(close DB via docker compose down/and close app by stopping it)
