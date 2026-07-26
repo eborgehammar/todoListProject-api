@@ -1,0 +1,28 @@
+#Test /active
+# GET http://localhost:8080/list/active
+
+
+# Test /addTask
+# POST http://localhost:8080/list/addTask
+# Content-Type: application/json
+
+# {"title": "Build out save() functionality of application",
+#  "description": "Make the endpoint accept HTTP request and send data to DB table",
+#  "goalEndDate": "2026-07-03"}
+
+
+# Add another task for testing
+# POST http://localhost:8080/list/addTask
+# Content-Type: application/json
+
+# {"title": "Advance my pedigree by learning and building cool things",
+#  "description": "Specifically, complete this application's base functionality",
+#  "goalEndDate": "2026-07-06"}
+
+
+#Test update
+PATCH http://localhost:8080/list/1
+Content-Type: application/json
+
+{"comments": "HELLO?! HAS THIS BEEN UPDATED?!",
+"goalEndDate": "2029-07-15"}
